@@ -417,11 +417,11 @@ $$ d^{n+1} \circ d^{n} = 0 $$
 
 Homology:
 
-$$ H_{n}(C) = \mathrm{Ker} \partial_{n} / \mathrm{Im} \partial_{n+1} $$
+$$ H_{n}(C) = \mathrm{Ker} \: \partial_{n} / \mathrm{Im} \: \partial_{n+1} $$
 
 Cohomology:
 
-$$ H^{n}(C) = \mathrm{Ker} d^{n} / \mathrm{Im} d^{n-1} $$
+$$ H^{n}(C) = \mathrm{Ker} \: d^{n} / \mathrm{Im} \: d^{n-1} $$
 
 See also:
 
