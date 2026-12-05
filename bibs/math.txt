@@ -54,6 +54,7 @@ Franz\'{e}n, T. (2005). *G{\"o}del's Theorem: An incomplete guide to its use and
 Frankel, T. (1997). *The Geometry of Physics: An Introduction*. Cambridge University Press.
 Freed, D.S. (2012). The cobordism hypothesis. *Bulletin of the American Mathematical Society*, 50, 57--92. https://www.ams.org/journals/bull/2013-50-01/S0273-0979-2012-01393-9/S0273-0979-2012-01393-9.pdf
 Frenkel, E. (2005). Lectures on the Langlands program and conformal field theory. https://arxiv.org/abs/hep-th/0512172
+Gallier, J. & Quaintance, J. (2025). *Homology, Cohomology, and Sheaf Cohomology for Algebraic Topology, Algebraic Geometry, and Differential Geometry*. https://www.engineering.upenn.edu/~jean/sheaves-cohomology.pdf
 Girard, J.Y. (1987). Linear logic. *Theoretical Computer Science*, 50, 1--102. http://girard.perso.math.cnrs.fr/linear.pdf
 Girard, J.Y., Lafont, Y., & Taylor, P. (1990). *Proofs and Types*. Cambridge University Press. https://www.paultaylor.eu/stable/prot.pdf
 Girard, J.Y. (2006). Linear logic, its syntax and semantics. https://www.cs.brandeis.edu/~cs112/2006-cs112/docs/girard-intro.pdf

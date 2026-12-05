@@ -400,13 +400,28 @@ $$ \iint_{\partial V} \vec{F} \cdot \mathrm{d}\vec{S} = \iiint_V (\nabla \cdot \
     -   Bronstein, M.M. et al. (2021). [Geometric deep learning: Grids, groups, graphs, geodesics, and gauges](https://arxiv.org/abs/2104.13478). [^Bronstein2021p56]
     -   Wang, S., Nabizadeh, M.S., & Chern, A. (2023). [Exterior Calculus in Graphics](https://stephaniewang.page/files/ECIG_notes_v1.00.pdf). [^Wang2023]
 -   [De Rham cohomology](https://en.wikipedia.org/wiki/De_Rham_cohomology)
+    -   Three types of invariants can be assigned to a topological space: homotopy, homology, and cohomology groups
+    -   Gallier, J. & Quaintance, J. (2025). [*Homology, Cohomology, and Sheaf Cohomology for Algebraic Topology, Algebraic Geometry, and Differential Geometry*](https://www.engineering.upenn.edu/~jean/sheaves-cohomology.pdf). [^Gallier2025]
 -   [Chern-Simons theory](https://en.wikipedia.org/wiki/Chern%E2%80%93Simons_theory)
+    -   Albert Schwarz (b. 1934), Shiing-Shen Chern (1911-2004), Jim Simons (1938-2024)
 -   Non-commutative
     -   Connes, A. (1985). [Non-commutative differential geometry](https://link.springer.com/article/10.1007/BF02698807). [^Connes1985a]
 
 Hodge star:
 
 $$ a \times b = \star(a \wedge b) $$
+
+Exterior derivative:
+
+$$ d^{n+1} \circ d^{n} = 0 $$
+
+Homology:
+
+$$ H_{n}(C) = \mathrm{Ker} \partial_{n} / \mathrm{Im} \partial_{n+1} $$
+
+Cohomology:
+
+$$ H^{n}(C) = \mathrm{Ker} d^{n} / \mathrm{Im} d^{n-1} $$
 
 See also:
 
@@ -417,6 +432,7 @@ See also:
 [^Connes1985a]: @Connes_1985_Non_commutative_differential_geometry\.
 [^Frankel1997]: @Frankel_1997_The_Geometry_of_Physics_An_Introduction\.
 [^Fre2013v1ch2]: @Fre_2013_Gravity_a_Geometrical_Course_Volume_1\, ch. 2.
+[^Gallier2025]: @Gallier_2025_Homology_Cohomology_and_Sheaf_Cohomology\.
 [^Sussman2013]: @Sussman_2013_Functional_Differential_Geometry\.
 [^Tao2007]: @Tao_2007_Differential_forms_and_integration\.
 [^Tu2017]: @Tu_2017_Differential_Geometry_Connections_Curvature\.
