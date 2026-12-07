@@ -1431,6 +1431,8 @@ See also:
 -   [Unique games conjecture](https://en.wikipedia.org/wiki/Unique_games_conjecture)
     -   [Proof by OpenAI](https://raw.githubusercontent.com/openai/math/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf) released September 23, 2026.
 
+$$ \mathrm{L} &\subseteq \mathrm{NL} \subseteq \mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{PSPACE} \subseteq \mathrm{EXPTIME} \subseteq \mathrm{NEXPTIME} \subseteq \mathrm{EXPSPACE} $$
+
 See also:
 
 -   [Proof theory](#proof-theory)
