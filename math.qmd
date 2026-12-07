@@ -10,7 +10,7 @@ Here we dig into issues of what is _**abstraction**_.
 
 First we survey the following branches of mathematics:
 algebra, analysis, geometry and topology, number theory, combinatorics,
-game theory, logic, set theory, model theory, computation, and category theory.
+logic, set theory, model theory, computation, game theory, and category theory.
 Then we discuss unification programs across branches
 and formal verification,
 followed by sections on positions in philosophy of mathematics,
@@ -562,46 +562,6 @@ Combinatorics
 [^Corneil1970]: @Corneil_1970_An_efficient_algorithm_for_graph_isomorphism\.
 [^Haralick1980]: @Haralick_1980_Increasing_tree_search_efficiency_for_constraint\.
 [^Ullmann1976]: @Ullmann_1976_An_algorithm_for_subgraph_isomorphism\.
-
-
-Game theory
---------------------------------------------------------------------------------
-
-### Introduction
-
--   von Neumann, J. & Morgenstern, O. (1944). *Theory of Games and Economic Behavior*. [^vonNeumann1944]
--   Nash, J. (1950). Equilibrium points in n-person games. [^Nash1950]
--   Nash, J. (1951). Non-cooperative games. [^Nash1951]
--   Shannon, C.E. (1950). [Programming a computer for playing chess](https://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf). [^Shannon1950]
-
-Pedagogy:
-
--   Roughgarden, T. (2013). Video: [Twenty Lectures on Algorithmic Game Theory](https://www.youtube.com/watch?v=ssAEgJKRe9o).
--   Roughgarden, T. (2016). *Twenty Lectures on Algorithmic Game Theory*. [^Roughgarden2016b]
-
-See also:
-
--   [Decision theory](statistics.html#decision-theory)
--   [Mechanism design](https://en.wikipedia.org/wiki/Mechanism_design)
--   [Reinforcement learning](statistics.html#reinforcement-learning)
-
-[^Roughgarden2016b]: @Roughgarden_2016_Twenty_Lectures_on_Algorithmic_Game_Theory\.
-[^vonNeumann1944]: @vonNeumann_1944_Theory_of_Games_and_Economic_Behavior\.
-[^Nash1950]: @Nash_1950_Equilibrium_points_in_n_person_games\.
-[^Nash1951]: @Nash_1951_Non_cooperative_games\.
-[^Shannon1950]: @Shannon_1950_Programming_a_computer_for_playing_chess\.
-
-
-### Nash's theorem
-
--   Nash equilibrium
--   TODO: Coarse correlated equilibria [^Roughgarden2016pX]
-
-See also:
-
--   [Regret minimization](statistics.html#regret-minimization)
-
-[^Roughgarden2016pX]: @Roughgarden_2016_Twenty_Lectures_on_Algorithmic_Game_Theory\, p. TODO.
 
 
 Logic
@@ -1510,6 +1470,50 @@ See also:
 [^Aaronson2011]: @Aaronson_2011_Why_philosophers_should_care_about_computational\.
 [^Gorard2022]: @Gorard_2022_A_functorial_perspective_on_multicomputational\.
 [^Morin2013]: @Morin_2013_Open_Data_Structures\.
+
+
+Game theory
+--------------------------------------------------------------------------------
+
+### Introduction
+
+-   von Neumann, J. & Morgenstern, O. (1944). *Theory of Games and Economic Behavior*. [^vonNeumann1944]
+-   Nash, J. (1950). Equilibrium points in n-person games. [^Nash1950]
+-   Nash, J. (1951). Non-cooperative games. [^Nash1951]
+-   Shannon, C.E. (1950). [Programming a computer for playing chess](https://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf). [^Shannon1950]
+
+Pedagogy:
+
+-   Roughgarden, T. (2013). Video: [Twenty Lectures on Algorithmic Game Theory](https://www.youtube.com/watch?v=ssAEgJKRe9o).
+-   Roughgarden, T. (2016). *Twenty Lectures on Algorithmic Game Theory*. [^Roughgarden2016b]
+
+See also:
+
+-   [Decision theory](statistics.html#decision-theory)
+-   [Mechanism design](https://en.wikipedia.org/wiki/Mechanism_design)
+-   [Reinforcement learning](statistics.html#reinforcement-learning)
+
+[^Roughgarden2016b]: @Roughgarden_2016_Twenty_Lectures_on_Algorithmic_Game_Theory\.
+[^vonNeumann1944]: @vonNeumann_1944_Theory_of_Games_and_Economic_Behavior\.
+[^Nash1950]: @Nash_1950_Equilibrium_points_in_n_person_games\.
+[^Nash1951]: @Nash_1951_Non_cooperative_games\.
+[^Shannon1950]: @Shannon_1950_Programming_a_computer_for_playing_chess\.
+
+
+### Nash's theorem
+
+-   Nash equilibrium
+-   TODO: Coarse correlated equilibria [^Roughgarden2016pX]
+-   Computing a Nash equilibrium is [PPAD](https://en.wikipedia.org/wiki/PPAD_(complexity))-complete
+    -   Nash's theorem guarantees that an equilibrium exists, but finding one is believed to be intractable.
+    -   Daskalakis, C., Goldberg, P.W., & Papadimitriou, C.H. (2009). [The complexity of computing a Nash equilibrium](https://doi.org/10.1137/070699652).
+
+See also:
+
+-   [Complexity theory](#complexity-theory)
+-   [Regret minimization](statistics.html#regret-minimization)
+
+[^Roughgarden2016pX]: @Roughgarden_2016_Twenty_Lectures_on_Algorithmic_Game_Theory\, p. TODO.
 
 
 Category theory
