@@ -1,6 +1,6 @@
 bibs/mybib.bib
+mybib.log
 _site/
 .quarto/
 **/*.quarto_ipynb
-
 /.quarto/
