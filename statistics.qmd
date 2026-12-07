@@ -2520,6 +2520,7 @@ Pedagogy:
 -   Deep Reinforcement Learning: A Brief Survey [^Arulkumaran2017]
 -   Cesa-Bianchi, N. & Lugosi, G. (2006). [*Prediction, Learning, and Games*](https://ii.uni.wroc.pl/~lukstafi/pmwiki/uploads/AGT/Prediction_Learning_and_Games.pdf). [^CesaBianchi2006]
 -   OpenAI. (2018). [Spinning Up](https://spinningup.openai.com/en/latest/).
+-   NVIDIA. (2026). [RL for real](https://nvlabs.github.io/rl-for-real/).
 
 Tutorials:
 

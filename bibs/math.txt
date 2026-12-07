@@ -5,6 +5,7 @@ Aguirre, A., Foster, B., & Merali, Z. (2016). *Trick Or Truth?: The mysterious c
 Alama, J., Oppenheimer, P.E., & Zalta, E.N. (2015). Automating Leibniz's theory of concepts. In A. Felty & A. Middeldorp (eds.), *Automated Deduction - CADE 25: Proceedings of the 25th International Conference on Automated Deduction, (pp. 73--97). Springer. https://mally.stanford.edu/Papers/cade.pdf
 Atiyah, M. et al. (1994). Responses to "Theoretical Mathematics: Toward a cultural synthesis of mathematics and theoretical physics", by A. Jaffe and F. Quinn. *Bulletin of the American Mathematical Society*, 30, 178--207. https://arxiv.org/abs/math/9404229
 Awodey, S. & Forssell, H. (2013). First-order logical duality. *Annals of Pure and Applied Logic*, 164, 319--348.
+Awodey, S. (2012). Type theory and homotopy. In Dybjer, P. et al. (eds.), *Epistemology versus Ontology: Essays on the Philosophy and Foundations of Mathematics in Honour of Per Martin-L{\"o}f* (pp. 183--201). Springer.
 Awodey, S. (2014). Structuralism, invariance, and univalence. *Philosophia Mathematica*, 22, 1--11. https://www.andrew.cmu.edu/user/awodey/preprints/siu.pdf
 Azzouni, J. (2015). Nominalism, the nonexistence of mathematical objects. In Davis, E. & Davis, P. (eds.), *Mathematics, Substance and Surmise* (pp. 133-145). Springer.
 Baez, J.C. (2002). The octonions. *Bulletin of the American Mathematical Society*, 39, 145--205. https://arxiv.org/abs/math/0105155

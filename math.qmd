@@ -254,6 +254,20 @@ $$
 [^Westbury2010]: @Westbury_2010_Hurwitz_theorem_on_composition_algebras\.
 
 
+### Algebraic topology
+
+-   Three types of invariants can be assigned to a topological space: homotopy, homology, and cohomology groups
+-   Two spaces are said to be homotopy-equivalent if there are continuous maps going back and forth, the composites of which are homotopical to the respective identity mappings. Such spaces differ only by a continuous deformation.
+-   Fundamental group
+-   Gallier, J. & Quaintance, J. (2025). [*Homology, Cohomology, and Sheaf Cohomology for Algebraic Topology, Algebraic Geometry, and Differential Geometry*](https://www.engineering.upenn.edu/~jean/sheaves-cohomology.pdf). [^Gallier2025]
+
+[^Gallier2025]: @Gallier_2025_Homology_Cohomology_and_Sheaf_Cohomology\.
+
+See also:
+
+-   [Differential geometry](#differential-geometry)
+
+
 ### More
 
 -   [Algebraic number theory](https://en.wikipedia.org/wiki/Algebraic_number_theory)
@@ -400,8 +414,8 @@ $$ \iint_{\partial V} \vec{F} \cdot \mathrm{d}\vec{S} = \iiint_V (\nabla \cdot \
     -   Bronstein, M.M. et al. (2021). [Geometric deep learning: Grids, groups, graphs, geodesics, and gauges](https://arxiv.org/abs/2104.13478). [^Bronstein2021p56]
     -   Wang, S., Nabizadeh, M.S., & Chern, A. (2023). [Exterior Calculus in Graphics](https://stephaniewang.page/files/ECIG_notes_v1.00.pdf). [^Wang2023]
 -   [De Rham cohomology](https://en.wikipedia.org/wiki/De_Rham_cohomology)
-    -   Three types of invariants can be assigned to a topological space: homotopy, homology, and cohomology groups
-    -   Gallier, J. & Quaintance, J. (2025). [*Homology, Cohomology, and Sheaf Cohomology for Algebraic Topology, Algebraic Geometry, and Differential Geometry*](https://www.engineering.upenn.edu/~jean/sheaves-cohomology.pdf). [^Gallier2025]
+    -   Georges de Rham (1903-1990)
+    -   Cochain complexes
 -   [Chern-Simons theory](https://en.wikipedia.org/wiki/Chern%E2%80%93Simons_theory)
     -   Albert Schwarz (b. 1934), Shiing-Shen Chern (1911-2004), Jim Simons (1938-2024)
 -   Non-commutative
@@ -425,6 +439,7 @@ $$ H^{n}(C) = \mathrm{Ker} \: d^{n} / \mathrm{Im} \: d^{n-1} $$
 
 See also:
 
+-   [Algebraic topology](#algebraic-topology)
 -   [Fiber bundles](physics.html#fiber-bundles)
 
 [^Bronstein2021p56]: @Bronstein_2021_Geometric_deep_learning_Grids_groups_graphs\, p. 56--60.
@@ -432,7 +447,6 @@ See also:
 [^Connes1985a]: @Connes_1985_Non_commutative_differential_geometry\.
 [^Frankel1997]: @Frankel_1997_The_Geometry_of_Physics_An_Introduction\.
 [^Fre2013v1ch2]: @Fre_2013_Gravity_a_Geometrical_Course_Volume_1\, ch. 2.
-[^Gallier2025]: @Gallier_2025_Homology_Cohomology_and_Sheaf_Cohomology\.
 [^Sussman2013]: @Sussman_2013_Functional_Differential_Geometry\.
 [^Tao2007]: @Tao_2007_Differential_forms_and_integration\.
 [^Tu2017]: @Tu_2017_Differential_Geometry_Connections_Curvature\.
@@ -1497,10 +1511,13 @@ Grothendieck:
 -   [Homotopy type theory](https://ncatlab.org/nlab/show/homotopy+type+theory) - nLab
 -   [*Homotopy Type Theory: Univalent Foundations of Mathematics*](https://homotopytypetheory.org/book/) (2013)
 -   [*Kerodon*](https://kerodon.net/)
+-   Awodey, S. (2012). Type theory and homotopy. [^Awodey2012]
 
 See also:
 
 -   [Univalent foundations](math.html#univalent-foundations)
+
+[^Awodey2012]: @Awodey_2012_Type_theory_and_homotopy\.
 
 
 ### Cobordism hypothesis
