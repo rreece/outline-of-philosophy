@@ -170,6 +170,7 @@ Tarski, A. (1983). The concept of truth in formalized languages. In J. Corcoran 
 Tegmark, M. (2008). The mathematical universe. *Foundations of Physics*, 38, 101--150. https://arxiv.org/abs/0704.0646
 Tegmark, M. (2014). *Our Mathematical Universe*. Knopf.
 Teller, P. (1989). *A Modern Formal Logic Primer*. Prentice Hall. https://tellerprimer.ucdavis.edu/
+Thurston, W.P. (1994). On proof and progress in mathematics. https://arxiv.org/abs/math/9404236
 Tu, L.W. (2017). *Differential Geometry: Connections, Curvature, and Characteristic Classes*. Springer.
 Turing, A.M. (1937). On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society*, 42, 230--65.
 Ullmann, J.R. (1976). An algorithm for subgraph isomorphism. *Journal of the Association for Computing Machinery*, 23, 31--42.

@@ -579,6 +579,8 @@ TODO: Note that Everettian QM would argue the Born rule is secondary and derivab
     -   Carcassi, G., Calderon, F., & Aidala, C.A. (2023). [The unphysicality of Hilbert spaces](https://arxiv.org/abs/2308.06669). [^Carcassi2023]
     -   Kronz, F. & Lupher, T. (2024). [Quantum theory and mathematical rigor](https://plato.stanford.edu/entries/qt-nvd/). - *SEP*
     -   [Erd&#337;s-Kaplansky theorem](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Kaplansky_theorem)
+    -   [Schwartz space](https://en.wikipedia.org/wiki/Schwartz_space)
+    -   [Laurent Schwartz](https://en.wikipedia.org/wiki/Laurent_Schwartz) (1915-2002)
 
 See also:
 

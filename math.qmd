@@ -1041,6 +1041,10 @@ See also:
 -   [Realizability](https://en.wikipedia.org/wiki/Realizability)
 -   Viteri, S. & DeDeo, S. (2022). [Epistemic phase transitions in mathematical proofs](https://www.sciencedirect.com/science/article/pii/S0010027722001081). [^Viteri2022]
 
+Discussion:
+
+-   Thurston, W.P. (1994). [On proof and progress in mathematics](https://arxiv.org/abs/math/9404236). [^Thurston1994]
+
 See also:
 
 -   [Category theory](#category-theory)
@@ -1049,6 +1053,7 @@ See also:
 -   [Logicism](#logicism)
 -   [Formalism](#formalism)
 
+[^Thurston1994]: @Thurston_1994_On_proof_and_progress_in_mathematics\.
 [^Viteri2022]: @Viteri_2022_Epistemic_phase_transitions_in_mathematical\.
 
 
