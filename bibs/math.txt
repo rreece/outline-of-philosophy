@@ -116,6 +116,7 @@ Mart{\'i}nez-Ordaz, M.R. (2021). The ignorance behind inconsistency toleration. 
 McCrimmon, K. (2000). *A Taste of Jordan Algebras*. Springer. http://old.math.nsc.ru/LBRT/a1/files/mccrimmon.pdf
 Miguel-G\'{o}mez, A. (2025). On stable Kim-forking and rosy theories. https://arxiv.org/abs/2503.23936
 Mill, J.S. (1877). *An Examination of Sir William Hamilton's Philosophy, vol II*. New York: Henry Holt and Co.
+Milne, J.S. (2025). *Group Theory*. https://www.jmilne.org/math/CourseNotes/GT.pdf
 Monk, J.D. (1976). *Mathematical Logic*. Springer.
 Morin, P. (2013). *Open Data Structures*. https://opendatastructures.org/
 Nash, J. (1950). Equilibrium points in n-person games. *Proceedings of the National Academy of Sciences*, 36, 48--49.

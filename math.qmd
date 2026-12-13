@@ -162,6 +162,7 @@ are the partial standard deviations.
 -   [Monstrous moonshine](https://en.wikipedia.org/wiki/Monstrous_moonshine)
     -   [Richard Borcherds](https://en.wikipedia.org/wiki/Richard_Borcherds) (b. 1959)
 -   Carter, N. (2009). *Visual Group Theory*. [^Carter2009]
+-   Milne, J.S. (2025). *Group Theory*. [^Milne2025]
 
 Summarizing the classification of finite simple groups:
 
@@ -180,6 +181,7 @@ Summarizing the classification of finite simple groups:
 
 [^Carter2009]: @Carter_2009_Visual_Group_Theory\.
 [^Huang2026]: @Huang_2026_The_Mathieu_group_M23_is_a_Galois_group_over_Q\.
+[^Milne2025]: @Milne_2025_Group_Theory\.
 
 
 ### Infinite groups
