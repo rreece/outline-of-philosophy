@@ -144,8 +144,11 @@ are the partial standard deviations.
 ### Finite groups
 
 -   [Group](https://en.wikipedia.org/wiki/Group_(mathematics))
--   [Cayley's theorem](https://en.wikipedia.org/wiki/Cayley%27s_theorem)
--   [Jordan-H&ouml;lder theorem](https://en.wikipedia.org/wiki/Composition_series)
+-   _Fundamental theorem of finite abelian groups_: Every finite abelian group is isomorphic to a direct product of cyclic groups of prime-power order, and this decomposition is unique up to the order of its factors.
+-   [Cayley's theorem](https://en.wikipedia.org/wiki/Cayley%27s_theorem): Every group is isomorphic to a subgroup of a symmetric group.
+    In other words, for any group $G$, the map $G \rightarrow \textrm{Sym}(G)$ is an injective homomorphism, so it defines an isomorphism
+    from $G$ onto a subgroup of $\textrm{Sym}(G)$.
+-   [Jordan-H&ouml;lder theorem](https://en.wikipedia.org/wiki/Composition_series): If a group has a composition series, then it is unique with some technical caveats.
 -   [Classification of finite simple groups](https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups)
     -   Every finite simple group is either cyclic, alternating, Lie type, one of 26 exceptions called sporadic, or the Tits group.
     -   There are 26 sporadic simple groups or 27 if you count the Tits group (otherwise the Tits group is classified as a twisted Chevalley group of Lie type).
