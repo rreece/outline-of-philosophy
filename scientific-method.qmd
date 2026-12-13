@@ -483,6 +483,7 @@ Hume:
         -   "It is absurd to hope that another Newton will arise in the future
             who will make comprehensible to us the production of a blade of grass according to natural laws"
         -   He was wrong!
+    -   [kantatlas.com](https://kantatlas.com/)
 
 [^Kant1996]: @Kant_1996_Critique_of_Pure_Reason\. 
 [^Newton2016]: @Newton_2016_The_Principia_Mathematical_Principles_of_Natural\.
