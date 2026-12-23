@@ -89,16 +89,15 @@ Technological growth
 ### Future of computing
 
 -   Feynman, R.P. (1959). [There's plenty of room at the bottom](https://calteches.library.caltech.edu/1976/1/1960Bottom.pdf). [^Feynman1959]
--   Vinge, V. (1993). [The coming technological singularity](https://edoras.sdsu.edu/~vinge/misc/singularity.html). [^Vinge1993]
 
 See also:
 
 -   [Industrial Revolution](human-condition.html#industrial-revolution)
     in the [Outline on the human condition](human-condition.html)
--   [Artificial intelligence](future.html#artificial-intelligence)
+-   [Artificial intelligence](#artificial-intelligence)
+-   [Transhumanism](#transhumanism)
 
 [^Feynman1959]: @Feynman_1959_Theres_plenty_of_room_at_the_bottom\.
-[^Vinge1993]: @Vinge_1993_The_coming_technological_singularity\.
 
 
 ### Future of the internet
@@ -255,12 +254,22 @@ Jeremy Howard warning about the abilities of models like GPT-2:
 Transhumanism
 --------------------------------------------------------------------------------
 
--   Nietzsche, F. (1883). *Thus Spoke Zarathustra*.
+-   Samuel Butler (1835-1902)
+    -   Butler, S. (1863). [Darwin among the Machines](https://en.wikipedia.org/wiki/Darwin_among_the_Machines).
+    -   Butler, S. (1872). [*Erewhon*](https://en.wikipedia.org/wiki/Erewhon).
+-   Friedrich Nietzsche (1844-1900)
+    -   Nietzsche, F. (1883). *Thus Spoke Zarathustra*.
     -   &Uuml;bermensch
--   Haldane, J.B.S. (1924). [Daedalus; or, Science and the Future](http://bactra.org/Daedalus.html).
--   Russell, B. (1924). [Icarus, or the future of science](http://bactra.org/Icarus.html).
--   Huxley, Julian (1957). [Transhumanism](https://web.archive.org/web/20160625132722/http://www.transhumanism.org/index.php/WTA/more/huxley).
--   Moravec, H. (1998). [When will computer hardware match the human brain?](https://jetpress.org/volume1/moravec.htm) [^Moravec1998]
+-   Bertrand Russell (1872-1970)
+    -   Russell, B. (1924). [Icarus, or the future of science](http://bactra.org/Icarus.html).
+-   Julian Huxley (1887-1975)
+    -   Huxley, J. (1957). [Transhumanism](https://web.archive.org/web/20160625132722/http://www.transhumanism.org/index.php/WTA/more/huxley).
+-   J.B.S. Haldane (1892-1964)
+    -   Haldane, J.B.S. (1924). [Daedalus; or, Science and the Future](http://bactra.org/Daedalus.html).
+-   Victor Vinge (1944-2024)
+    -   Vinge, V. (1993). [The coming technological singularity](https://edoras.sdsu.edu/~vinge/misc/singularity.html). [^Vinge1993]
+-   Hans Moravec (b. 1948)
+    -   Moravec, H. (1998). [When will computer hardware match the human brain?](https://jetpress.org/volume1/moravec.htm) [^Moravec1998]
 -   Ray Kurzweil (b. 1948)
     -   *The Age of Intelligent Machines* (1990)
     -   *The Age of Spiritual Machines* (1999)
@@ -268,25 +277,23 @@ Transhumanism
     -   *How to Create a Mind* (2012)
     -   *The Singularity Is Nearer* (2024)
 -   Nick Bostrom (b. 1973)
+    -   *Anthropic Bias: Observation Selection Effects in Science and Philosophy* (2002)
+    -   *Global Catastrophic Risks* (2008)
+    -   *Human Enhancement* (2009)
+    -   *Superintelligence: Paths, Dangers, Strategies* (2014)
+    -   *Deep Utopia: Life and Meaning in a Solved World* (2024)
     -   Bostrom, N. (2005). [The fable of the dragon-tyrant](https://www.nickbostrom.com/fable/dragon.html). [^Bostrom2005]
 -   Eliezer Yudkowsky (b. 1979)
     -   Yudkowsky, E. (1996). [Singularity](https://web.archive.org/web/20070613184827/http://yudkowsky.net/singularity.html).
     -   Yudkowsky, E. (2008). Artificial intelligence as a positive and negative factor in global risk. [^Yudkowsky2008]
--   Related terms:
-    -   Extropianism
-    -   Rationalism
-    -   Effective altruism
-    -   Effective accelerationism
-    -   Longtermism
-    -   Transhumanism
-    -   Singularitarianism
-    -   [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL) - Timnit Gebru and &Eacute;mile P. Torres
-    -   Torres, E.P. (2026). [Skeptical of the TESCREAL acronym? Read this](https://www.realtimetechpocalypse.com/p/skeptical-of-the-tescreal-acronym).
 -   Silicon Valley thought
     -   Barbrook, R. & Cameron, A. (1996). The Californian ideology. [^Barbrook1996]
     -   Uluorta, H.M. & Quill, L. (2022). The Californian ideology revisited. [^Uluorta2022]
     -   Andreessen, M. (2023). [The techno-optimist manifesto](https://a16z.com/the-techno-optimist-manifesto/).
     -   [LessWrong](https://www.lesswrong.com/)
+    -   Related terms: Transhumanism, Singularitarianism, Extropianism, Cosmism, Rationalism, Effective altruism / Effective accelerationism, Longtermism
+    -   [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL) - Timnit Gebru and &Eacute;mile P. Torres
+    -   Torres, E.P. (2026). [Skeptical of the TESCREAL acronym? Read this](https://www.realtimetechpocalypse.com/p/skeptical-of-the-tescreal-acronym).
 -   Organizations for AI futures studies
     -   [Machine Intelligence Research Institute](https://en.wikipedia.org/wiki/Machine_Intelligence_Research_Institute), Berkeley, CA (est. 2005)
         -   Formerly the Singularity Institute for Artificial Intelligence (est. 2000)
@@ -301,6 +308,8 @@ Transhumanism
 -   George Hotz
     -   [AI is smarter than me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html). 2026/11/30.
     -   [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html). 2026/12/20.
+-   William Depue
+    -   [singularity-index.org](https://singularity-index.org/)
 -   Discussion
     -   Modis, T. (2006). The singularity myth. [^Modis2006]
     -   Jane Street. (2026). Video: [Is the AI Singularity coming?](https://www.youtube.com/watch?v=IlgvRtTwaUs)
@@ -314,6 +323,7 @@ See also:
 [^Modis2006]: @Modis_2006_The_singularity_myth\.
 [^Moravec1998]: @Moravec_1998_When_will_computer_hardware_match_the_human_brain\.
 [^Uluorta2022]: @Uluorta_2022_The_Californian_ideology_revisited\.
+[^Vinge1993]: @Vinge_1993_The_coming_technological_singularity\.
 [^Yudkowsky2008]: @Yudkowsky_2008_Artificial_intelligence_as_a_positive_and_negative\.
 
 
