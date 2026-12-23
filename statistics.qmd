@@ -3012,7 +3012,12 @@ Roberts:
 
 ### Connectivists vs symbolicists
 
+>   Some early AI researchers believed that an artificial neural network of layered
+>   thresholding units, trained via backpropagation, would be "intelligent." [^Yudkowsky2008p6]
+
 -   Chollet, F. (2024). Talk: [It's not about scale, it's about abstraction](https://www.youtube.com/watch?v=s7_NlkBwdj8).
+
+[^Yudkowsky2008p6]: @Yudkowsky_2008_Artificial_intelligence_as_a_positive_and_negative\, p. 6.
 
 
 ###  Graphical tensor notation

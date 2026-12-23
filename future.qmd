@@ -270,6 +270,8 @@ Transhumanism
 -   Nick Bostrom (b. 1973)
     -   Bostrom, N. (2005). [The fable of the dragon-tyrant](https://www.nickbostrom.com/fable/dragon.html). [^Bostrom2005]
 -   Eliezer Yudkowsky (b. 1979)
+    -   Yudkowsky, E. (1996). [Singularity](https://web.archive.org/web/20070613184827/http://yudkowsky.net/singularity.html).
+    -   Yudkowsky, E. (2008). Artificial intelligence as a positive and negative factor in global risk. [^Yudkowsky2008]
 -   Related terms:
     -   Extropianism
     -   Rationalism
@@ -287,6 +289,7 @@ Transhumanism
     -   [LessWrong](https://www.lesswrong.com/)
 -   Organizations for AI futures studies
     -   [Machine Intelligence Research Institute](https://en.wikipedia.org/wiki/Machine_Intelligence_Research_Institute), Berkeley, CA (est. 2005)
+        -   Formerly the Singularity Institute for Artificial Intelligence (est. 2000)
         -   Eliezer Yudkowsky, Founder
         -   Bensinger, R. (2016). [AI and Effective Altruism](https://intelligence.org/2015/08/28/ai-and-effective-altruism/).
     -   [Future of Life Institute](https://futureoflife.org) (est. 2014)
@@ -294,7 +297,10 @@ Transhumanism
     -   [Future of Humanity Institute](https://en.wikipedia.org/wiki/Future_of_Humanity_Institute), Oxford University (2005-2024)
         -   Nick Bostrom, Director
     -   [AI Futures Project](https://en.wikipedia.org/wiki/AI_Futures_Project), Berkeley, CA (est. 2024)
-        -   Daniel Kokotajlo
+        -   Daniel Kokotajlo, Founder
+-   George Hotz
+    -   [AI is smarter than me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html). 2026/11/30.
+    -   [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html). 2026/12/20.
 -   Discussion
     -   Modis, T. (2006). The singularity myth. [^Modis2006]
     -   Jane Street. (2026). Video: [Is the AI Singularity coming?](https://www.youtube.com/watch?v=IlgvRtTwaUs)
@@ -308,6 +314,7 @@ See also:
 [^Modis2006]: @Modis_2006_The_singularity_myth\.
 [^Moravec1998]: @Moravec_1998_When_will_computer_hardware_match_the_human_brain\.
 [^Uluorta2022]: @Uluorta_2022_The_Californian_ideology_revisited\.
+[^Yudkowsky2008]: @Yudkowsky_2008_Artificial_intelligence_as_a_positive_and_negative\.
 
 
 My thoughts
