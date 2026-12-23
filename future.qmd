@@ -155,7 +155,7 @@ Discussion:
 -   Urban, T. (2015). [The AI Revolution: The Road to Superintelligence](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html). [^WaitButWhy2015]
     -   Urban, T. (2015). [The AI Revolution, Part 2: Our Immortality or Extinction](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html)
 -   Gwern. (2020). [The scaling hypothesis](https://www.gwern.net/Scaling-hypothesis#scaling-hypothesis).
--   Rubin, R. & Cowen, T. (2026). Video: [Tetragrammaton: Why is Tyler Cowen optimistic about AI?](https://www.youtube.com/watch?v=HGkoxpyo-cs).
+-   Rubin, R. & Cowen, T. (2026). Video: [Tetragrammaton: Why is Tyler Cowen optimistic about AI?](https://www.youtube.com/watch?v=HGkoxpyo-cs)
 
 Status reports:
 
@@ -262,6 +262,9 @@ Transhumanism
     -   &Uuml;bermensch
 -   Bertrand Russell (1872-1970)
     -   Russell, B. (1924). [Icarus, or the future of science](http://bactra.org/Icarus.html).
+-   Aldous Huxley (1894-1963)
+    -   *Brave New World* (1932)
+    -   *Island* (1962)
 -   Julian Huxley (1887-1975)
     -   Huxley, J. (1957). [Transhumanism](https://web.archive.org/web/20160625132722/http://www.transhumanism.org/index.php/WTA/more/huxley).
 -   J.B.S. Haldane (1892-1964)
