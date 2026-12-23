@@ -7,6 +7,7 @@ Albert, D.Z. (1992). *Quantum Mechanics and Experience*. Harvard University Pres
 Albrecht, A. & Steinhardt, P.J. (1982). Cosmology for Grand Unified Theories with radiatively induced symmetry breaking. *Physics Review Letters*, 48, 1220--1223. https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.48.1220
 Allori, V., D{\"u}rr, D., Goldstein, S., & Zangh{\`i}, N. (2002). Seven steps towards the classical world. *Journal of Optics B: Quantum and Semiclassical Optics*, 4, 482. https://arxiv.org/abs/quant-ph/0112005
 Allori, V. (2022). What is it like to be a relativistic GRW theory? Or: Quantum mechanics and relativity, still in conflict after all these years. *Foundations of Physics*, 52, 79. https://doi.org/10.1007/s10701-022-00595-5
+Alvarez, L.W. (1969). Recent developments in particle physics. *Science*, 165, 1071--1091.
 Ananthaswamy, A. (2021). This simple experiment could challenge standard quantum theory. *Scientific American*. https://www.scientificamerican.com/article/this-simple-experiment-could-challenge-standard-quantum-theory/
 Anderson, P.W. (1972). More is different. *Science*, 177, 393--396. http://science.sciencemag.org/content/177/4047/393
 Anzivino, C., Vaibhav, V. & Zaccone, A. (2024). Random close packing of binary hard spheres predicts the stability of atomic nuclei. https://arxiv.org/abs/2405.11268

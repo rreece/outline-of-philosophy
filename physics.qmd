@@ -2014,6 +2014,7 @@ The standard model of particle physics
 -   [Lawrence Berkeley National Laboratory](https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory) (est. 1931)
 -   [Ernest Lawrence](https://en.wikipedia.org/wiki/Ernest_Lawrence) (1901-1958)
 -   [Luis Walter Alvarez](https://en.wikipedia.org/wiki/Luis_Walter_Alvarez) (1911-1988)
+    -   Alvarez, L.W. (1969). Recent developments in particle physics. [^Alvarez1969]
 -   [Brookhaven National Laboratory](https://en.wikipedia.org/wiki/Brookhaven_National_Laboratory) (est. 1947)
 -   [Murray Gell-Mann](https://en.wikipedia.org/wiki/Murray_Gell-Mann) (1929-2019)
     -    First *Review of Particle Physics* (1957)
@@ -2026,6 +2027,7 @@ The standard model of particle physics
 -   [Robert R. Wilson](https://en.wikipedia.org/wiki/Robert_R._Wilson) (1914-2000)
 -   [Physics Problems for the Next Millennium](https://web.archive.org/web/20070527084922/http://feynman.physics.lsa.umich.edu/strings2000/millennium.html)
 
+[^Alvarez1969]: @Alvarez_1969_Recent_developments_in_particle_physics\.
 [^PDG2021]: @Zyla_2021_Review_of_Particle_Physics\.
 
 
