@@ -293,7 +293,7 @@ Transhumanism
     -   Barbrook, R. & Cameron, A. (1996). The Californian ideology. [^Barbrook1996]
     -   Uluorta, H.M. & Quill, L. (2022). The Californian ideology revisited. [^Uluorta2022]
     -   Andreessen, M. (2023). [The techno-optimist manifesto](https://a16z.com/the-techno-optimist-manifesto/).
-    -   [LessWrong](https://www.lesswrong.com/)
+    -   [LessWrong](https://www.lesswrong.com/) (est. 2009)
     -   Related terms: Transhumanism, Singularitarianism, Extropianism, Cosmism, Rationalism, Effective altruism / Effective accelerationism, Longtermism
     -   [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL) - Timnit Gebru and &Eacute;mile P. Torres
     -   Torres, E.P. (2026). [Skeptical of the TESCREAL acronym? Read this](https://www.realtimetechpocalypse.com/p/skeptical-of-the-tescreal-acronym).
@@ -311,7 +311,7 @@ Transhumanism
 -   George Hotz
     -   [AI is smarter than me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html). 2026/11/30.
     -   [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html). 2026/12/20.
--   William Depue
+-   Will Depue
     -   [singularity-index.org](https://singularity-index.org/)
 -   Discussion
     -   Modis, T. (2006). The singularity myth. [^Modis2006]
