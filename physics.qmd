@@ -2026,6 +2026,7 @@ The standard model of particle physics
 -   [Fermilab](https://en.wikipedia.org/wiki/Fermilab) (est. 1969)
 -   [Robert R. Wilson](https://en.wikipedia.org/wiki/Robert_R._Wilson) (1914-2000)
 -   [Physics Problems for the Next Millennium](https://web.archive.org/web/20070527084922/http://feynman.physics.lsa.umich.edu/strings2000/millennium.html)
+-   Ting, S. et al. (2025). [The rise of particle physics](https://arxiv.org/abs/2507.14275).
 
 [^Alvarez1969]: @Alvarez_1969_Recent_developments_in_particle_physics\.
 [^PDG2021]: @Zyla_2021_Review_of_Particle_Physics\.
