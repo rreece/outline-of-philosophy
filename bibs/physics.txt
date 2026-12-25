@@ -73,7 +73,7 @@ Broughton, M. et al. (2020). TensorFlow Quantum: A software framework for quantu
 Brown, M.R. & Hiley, B.J. (2004). Schr{\"o}dinger revisited: An algebraic approach. https://arxiv.org/abs/quant-ph/0005026
 Bub, J. (2019). 'Two Dogmas' redux. https://arxiv.org/abs/1907.06240
 Buchholz, D. (1998). Current trends in axiomatic quantum field theory. https://arxiv.org/abs/hep-th/9811233
-Buchholz, D. & Dybalski, W. (2005). Scattering in relativistic quantum field theory: basic concepts, tools, and results. https://arxiv.org/abs/math-ph/0509047v3
+Buchholz, D. & Dybalski, W. (2005). Scattering in relativistic quantum field theory: basic concepts, tools, and results. https://arxiv.org/abs/math-ph/0509047
 Buckingham, E. (1914). On physically similar systems; Illustrations of the use of dimensional equations. *Physical Review*, 4(4), 345--376.
 Bunge, M. (1955). Strife about complementarity (I). *The British Journal for the Philosophy of Science*, 6, 1--12. https://www.jstor.org/stable/685570
 Bunge, M. (1955). Strife about complementarity (II). *The British Journal for the Philosophy of Science*, 6, 141--154. https://www.jstor.org/stable/685522
@@ -338,6 +338,7 @@ Redhead, M. (1982). Quantum field theory for philosophers. *PSA: Proceedings of 
 Redhead, M. (1988). A philosopher looks at quantum field theory. In Brown, H.R. & Harr\'{e}, R. (Eds.) *Philosophical Foundations of Quantum Field Theory* (pp. 9--24). Oxford University Press.
 R{\'e}dei, M. (1996). Why John von Neumann did not like the Hilbert space formalism of quantum mechanics (and what he liked instead). *Studies in History and Philosophy of Science Part B*, 27, 493--510. https://doi.org/10.1016/S1355-2198(96)00017-2
 Reece, R. (2007). Quantum field theory: An introduction. http://rreece.github.io/publications/pdf/2007.Reece.Quantum-Field-Theory-An-Introduction.pdf
+Reece, R. (2026). Why supersymmetry? https://philpapers.org/rec/REEWSU
 Reichenbach, H. (1944). *Philosophic Foundations of Quantum Mechanics*. Berkeley, CA: University of California Press.
 Reichert, P. & Lazarovici, D. (2022). The point of primitive ontology. *Foundations of Physics*, 52(6), 1--18. http://philsci-archive.pitt.edu/21425/1/The_point_of_primitive_ontology.pdf
 Romero, G.E. (2015). On the ontology of spacetime: Substantivalism, relationism, eternalism, and emergence. *Foundations of Science*, 22, 141--159.
