@@ -1235,7 +1235,7 @@ Kastler:
 >   his procedures at [particle] accelerators. [^Kastler2003p6]
 
 [^Buchholz1998]: @Buchholz_1998_Current_trends_in_axiomatic_quantum_field_theory\.
-[^Fraser2009]: HERE
+[^Fraser2009]: @Fraser_2009_Quantum_field_theory_Underdetermination\.
 [^Fraser2011]: @Fraser_2011_How_to_take_particle_physics_seriously_A_further\.
 [^Haag1992]: @Haag_1992_Local_Quantum_Physics_Fields_Particles_Algebras\.
 [^Kastler2003p6]: @Kastler_2003_Rudolf_Haag_Eighty_Years\, p. 6.
