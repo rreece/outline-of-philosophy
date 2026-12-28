@@ -1219,6 +1219,7 @@ First rigorous perturbation theory in QFT according to Schreiber:
 -   Haag, R. (1992). *Local Quantum Physics: Fields, Particles, Algebras*. [^Haag1992]
 -   Buchholz, D. (1998). [Current trends in axiomatic quantum field theory](https://arxiv.org/abs/hep-th/9811233). [^Buchholz1998]
 -   Wallace, D. (2011). Taking particle physics seriously: A critique of the algebraic approach to quantum field theory. [^Wallace2011]
+-   Fraser, D. (2009). Quantum field theory: Underdetermination, inconsistency, and idealization. [^Fraser2009]
 -   Fraser, D. (2011). How to take particle physics seriously: A further defence of axiomatic quantum field theory. [^Fraser2011]
 
 Kastler:
@@ -1234,6 +1235,7 @@ Kastler:
 >   his procedures at [particle] accelerators. [^Kastler2003p6]
 
 [^Buchholz1998]: @Buchholz_1998_Current_trends_in_axiomatic_quantum_field_theory\.
+[^Fraser2009]: HERE
 [^Fraser2011]: @Fraser_2011_How_to_take_particle_physics_seriously_A_further\.
 [^Haag1992]: @Haag_1992_Local_Quantum_Physics_Fields_Particles_Algebras\.
 [^Kastler2003p6]: @Kastler_2003_Rudolf_Haag_Eighty_Years\, p. 6.
