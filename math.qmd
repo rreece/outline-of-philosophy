@@ -1650,6 +1650,8 @@ Unification programs
 
 ### Introduction
 
+-   Dyson, F. (2009). [Birds and frogs](https://www.ams.org/notices/200902/rtx090200212p.pdf). [^Dyson2009]
+
 Yanofsky, N.S. (2016). Why mathematics works so well:
 
 >   When you have two distinct fields of mathematics and they are shown to be
@@ -1673,6 +1675,7 @@ Yanofsky, N.S. (2016). Why mathematics works so well:
 >   are closely related. [^Aguirre2016p153]
 
 [^Aguirre2016p153]: Yanofsky (2016) In @Aguirre_2016_Trick_Or_Truth_The_mysterious_connection_between\, p. 153.
+[^Dyson2009]: @Dyson_2009_Birds_and_frogs\.
 
 
 ### Erlangen program

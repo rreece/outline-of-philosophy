@@ -43,6 +43,7 @@ De Cruz, H. (2016). Numerical cognition and mathematical realism. *Philosopher's
 Dorr, C. (2008). There are no abstract objects. In Sider, T. (ed.), *Contemporary Debates in Metaphysics* (pp. 32--64). Blackwell. https://pages.nyu.edu/dorr/papers/NoAbstractObjects.pdf
 Drake, S. (1957). *Discoveries and Opinions of Galileo*. New York: Doubleday and Co.
 Dwyer, P. S. (1967). Some applications of matrix derivatives in multivariate analysis. *Journal of the American Statistical Association*, 62, 607--625. https://www.tandfonline.com/doi/abs/10.1080/01621459.1967.10482934
+Dyson, F. (2009). Birds and frogs. *Notices of the American Mathematical Society*, 56, 212--223. https://www.ams.org/notices/200902/rtx090200212p.pdf
 Eilenberg, S. & MacLane, S. (1945). General theory of natural equivalences.  *Transactions of the American Mathematical Society*, 58, 231--294. https://www.ams.org/journals/tran/1945-058-00/S0002-9947-1945-0013131-6/S0002-9947-1945-0013131-6.pdf
 Enderton, H.B. (2009). Second-order and higher-order logic. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/archives/sum2019/entries/logic-higher-order/
 Ewald, W. (2018). The emergence of first-order logic. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/logic-firstorder-emergence/
